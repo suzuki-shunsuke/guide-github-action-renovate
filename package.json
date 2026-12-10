@@ -41,7 +41,7 @@
     "node": ">=16.14"
   },
   "volta": {
-    "node": "24.24.0"
+    "node": "26.15.0"
   },
   "overrides": {
     "tinypool": "^2.1.2",
